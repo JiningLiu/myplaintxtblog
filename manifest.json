@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "author": "Jining Liu",
+  "directories": [
+    {
+      "path": "/level 18",
+      "articles": [
+        {
+          "path": "/level 18/atnt-is-the-bane-of-my-existence",
+          "title": "at&t is the bane of my existence",
+          "subtitle": "genuinely impressively unintelligibly crap",
+          "date": "2026-08-06"
+        },
+        {
+          "path": "/level 18/applying-perpendicularly",
+          "title": "applying perpendicularly",
+          "subtitle": "some notes from my college app experience",
+          "date": "2026-05-22"
+        },
+        {
+          "path": "/level 18/wow-that-was-fast",
+          "title": "wow, that was fast",
+          "subtitle": "insert creative subtitle here",
+          "date": "2026-12-31"
+        },
+        {
+          "path": "/level 18/97-days",
+          "title": "97 days",
+          "subtitle": "exploring life, i guess",
+          "date": "2026-12-21"
+        },
+        {
+          "path": "/level 18/hello-world",
+          "title": "hello, world!",
+          "subtitle": "index 0",
+          "date": "2026-05-17"
+        },
+        {
+          "path": "/level 18/my-local-best-buy-restored-my-faith-in-humanity",
+          "title": "my local best buy restored my faith in humanity",
+          "subtitle": "i'm no longer unemployed",
+          "date": "2026-08-10"
+        }
+      ]
+    }
+  ]
+}
